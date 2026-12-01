@@ -1,26 +1,28 @@
 # Los Angeles combats Heat in preparation for the Summer 2028 Olympics
-### Final Project EDS 220: Using Landsat data to analyze each facility
+### Final Project EDS 220: Using Landsat data to analyze each facilities' surface temperature and comparing to the urba's average
 
 <p align="center">
   <img src="images/la_28.jpg" alt="LA Summer Olympics 2028" width="700">
 </p>
 
-## Final Project
+## EDS 220's Final Project
 
-## About
+This repository contains the materials for the [final project](https://meds-eds-220.github.io/MEDS-eds-220-course/assignments/final-project.html#ref-wikipedia_la28_venues_2026) for [EDS 220: Working with Environmental Datasets](https://bren.ucsb.edu/courses/eds-220), a course that is part of the Master of [Environmental Data Science program](https://bren.ucsb.edu/masters-programs/master-environmental-data-science) completed at the Bren School of Environmental Science and Management.
+
+## Purpose
 
 In 2028, Los Angeles will be hosting the Summer Olympics from July to August, during peak summer heat. The Olympics will occur at many venues scattered across the metropolitan area such as resident stadiums, arenas, and parks. A major concern is the heat affecting the athletes, workers, and audience members, potentially causing heat exhaustion or illness. Those in charge of hosting the Summer Olympics are preparing to combat the heat and are preparing on a large scale, such as ShadeLA which aims to provide shade around the venues but also heat-vulnerable neighborhoods.
 
 This project is tasked to use the Landsat surface temperature to answer the following questions:
 
-- " How many degrees above or below the urban area’s average each facility is, on the same date?"
-- "Which LA28 facilities sit in areas hotter or cooler than the Los Angeles urban area as a whole, and by how much?"
+- How many degrees above or below the urban area’s average each facility is, on the same date?
+- Which LA28 facilities sit in areas hotter or cooler than the Los Angeles urban area as a whole, and by how much?
 
 ## Highlights
 
--
--
--
+- Create a GeoDataframe using `gpd.GeoDataFrame()`, implement a CRS and a geometry by creating points from longitude and latitude using `gpd.points_from_xy()`.
+- Use `pystac_client.Client.open()` to open MPC data.
+- When retrieving `lwir11`, drop the band dimension of the data using `squeeze()` and `drop_vars()`.
 -
 
 ## Repository Structure
