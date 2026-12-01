@@ -1,13 +1,16 @@
 # Combating heat in LA for the Summer Olympics '28
 ### Final Project EDS 220: Analyzing the LA facilities' and urban area's surface temperature using Landsat Collection 2 Level-2
 
+
 <p align="center">
-  <img src="images/la_28.jpg" alt="LA Summer Olympics 2028" width="700">
+ <img src="images/la_28.jpg" alt="LA Summer Olympics 2028" width="700">
 </p>
+
 
 ## EDS 220's Final Project
 
 This repository contains the materials for the [final project](https://meds-eds-220.github.io/MEDS-eds-220-course/assignments/final-project.html#ref-wikipedia_la28_venues_2026) for [EDS 220: Working with Environmental Datasets](https://bren.ucsb.edu/courses/eds-220), a course that is part of the Master of [Environmental Data Science program](https://bren.ucsb.edu/masters-programs/master-environmental-data-science) completed at the Bren School of Environmental Science and Management.
+
 
 ## Purpose
 
@@ -20,10 +23,14 @@ This project is tasked to use the Landsat Collection 2 Level-2 surface temperatu
 
 ## Highlights
 
+The highlights for this workflow is:
+
 - Create a GeoDataframe using `gpd.GeoDataFrame()`, implement a CRS and a geometry by creating points from longitude and latitude using `gpd.points_from_xy()`.
 - Use `pystac_client.Client.open()` to open MPC data.
-- When retrieving surface temperature asset `lwir11`, drop the band dimension of the data using `squeeze()` and `drop_vars()`.
+- When retrieving the surface temperature asset `lwir11`, drop the band dimension of the data using `squeeze()` and `drop_vars()`.
 - Create a `for` loop, using the `buffer()` method for each facilities' average surface temperature within 500 meters of it.
+
+The final map displays the average surface temperature difference from the LA urban for 19 permanent facilities that will host competition for the Los Angeles Summer Olympic in 2028.
 
 ## Repository Structure
 
@@ -37,15 +44,16 @@ la28_heat
 |── images
 └── la28_heat.ipynb
 
+
 ```
 
-The notebook containing the workflow for the analysis lives inside the jupytr notebook called `la28_ipynb`. The data is on the local computer, but can be retrieved from their original site by follwowing the instructions provided in the Data section.
+The notebook containing the workflow for the analysis lives inside the jupytr notebook called `la28_ipynb`. The data is on the local computer, but can be retrieved from their original site by following the instructions provided in the Data section.
 
 ## Data
 
 1. **Landsat Collection 2 Level-2**: The Landsat data for this project was retrieved from [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2) to analyze surface temperature in preparation of Los Angeles hosting the 2028 Summer Olympics and mitigating heat-related illness. Access by opening MPC data catalog using `pystac_client.Client.open()`.
 
-2. Los Angeles urban area: The dataframe used to indicate the Los Angeles urban area to compare average temperatures is from the [Census Bureau’s 2026 TIGER/Line shapefiles](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html#form-dropdown-790442341). Access the data by visiting the website, clicking under download `Web Interface` and downloading `urban area` zip file.
+2. Los Angeles urban area: The dataframe used to indicate the Los Angeles urban area to compare average temperatures is from the [Census Bureau’s 2026 TIGER/Line shapefiles](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html#form-dropdown-790442341). Access the data by visiting the website, clicking under 'Web Interface` and downloading the `urban area` zip file.
 
 2. LA28 facilities: The CSV file contains the coordinates for the permanent facilities that will host the 2028 competitions. There are 19 locations in the Los Angeles area and was retrieved from the official [LA28 venue list](https://la28.org/en/games-plan/venues.html), cross-referenced with the venue statuses on Wikipedia. The data was given by the instructor as a csv file, but the facilities, their location, and purpose are on the official Summer Olympic website.
 
