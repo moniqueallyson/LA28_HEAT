@@ -2,7 +2,7 @@
 ### Final Project EDS 220: Using Landsat data to analyze each facility
 
 <p align="center">
-  <img src="image/la_28.jpg" alt="LA Summer Olympics 2028" width="700">
+  <img src="images/la_28.jpg" alt="LA Summer Olympics 2028" width="700">
 </p>
 
 ## Final Project
