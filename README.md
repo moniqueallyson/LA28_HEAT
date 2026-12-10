@@ -58,10 +58,10 @@ The notebook containing the workflow for the analysis lives inside the Jupyter n
 
 ## References
 
+Galaz García, C. (2026). Final Project. EDS 220: Working with Environmental Datasets, UC Santa Barbara. [available here](https://meds-eds-220.github.io/MEDS-eds-220-course/assignments/final-project.html)
+
 Microsoft planetary computer. (2024). Microsoft.Com. [available here](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2). [Accessed: Nov. 30, 2026]
 
 US Census Bureau. (2026, October 14). TIGER/line shapefiles. Census.Gov. [available here](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html). [Accessed: Nov. 30, 2026]
 
 Venues. (2024). La28.Org. [available here](https://la28.org/en/games-plan/venues.html). [Accessed: Nov. 30, 2026]
-
-Galaz García, C. (2026). Final Project. EDS 220: Working with Environmental Datasets, UC Santa Barbara. [available here](https://meds-eds-220.github.io/MEDS-eds-220-course/assignments/final-project.html)
